@@ -1,0 +1,21 @@
+[
+  { "name": "村民", "type": "villager", "color": "#27ae60", "syncAcrossBoards": false },
+  { "name": "大村民", "type": "villager", "color": "#2ecc71", "syncAcrossBoards": false },
+  { "name": "狼人", "type": "wolf", "color": "#e74c3c", "syncAcrossBoards": false },
+  { "name": "大狼人", "type": "wolf", "color": "#c0392b", "syncAcrossBoards": false },
+  { "name": "预言家", "type": "seer", "color": "#9b59b6", "syncAcrossBoards": false },
+  { "name": "女巫", "type": "witch", "color": "#e67e22", "syncAcrossBoards": false },
+  { "name": "猎人", "type": "hunter", "color": "#2d6a4f", "syncAcrossBoards": false },
+  { "name": "愚者", "type": "fool", "color": "#ffb3c1", "syncAcrossBoards": false },
+  { "name": "守卫", "type": "guard", "color": "#e9c46a", "syncAcrossBoards": false },
+  { "name": "大神", "type": "god", "color": "#1abc9c", "syncAcrossBoards": false },
+  { "name": "小神", "type": "minor-god", "color": "#1abc9c", "syncAcrossBoards": false },
+  { "name": "金水", "type": "golden-water", "color": "#ffd700", "syncAcrossBoards": false },
+  { "name": "银水", "type": "silver-water", "color": "#c0c0c0", "syncAcrossBoards": false },
+  { "name": "好人", "type": "good-person", "color": "#2ecc71", "syncAcrossBoards": false },
+  { "name": "疑神", "type": "suspected-god", "color": "#e67e22", "syncAcrossBoards": false },
+	{ "name": "警下", "type": "police-3", "color": "#E0AAAA", "syncAcrossBoards": true },
+  { "name": "警一", "type": "police-1", "color": "#3498db", "syncAcrossBoards": false },
+  { "name": "警二", "type": "police-2", "color": "#3498db", "syncAcrossBoards": false },
+  { "name": "警三", "type": "police-3", "color": "#3498db", "syncAcrossBoards": false }
+]
